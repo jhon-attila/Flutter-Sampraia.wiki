@@ -1,0 +1,1 @@
+- O aplicativo Sampraia tem o objetivo de mostrar as praias do litoral paulista, fornecendo informações sobre qualidade da água, avaliação de outros usuários, localização com um mapa, um link para o Whatsapp para contato com os desenvolvedores. 
